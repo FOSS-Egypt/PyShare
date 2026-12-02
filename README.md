@@ -6,9 +6,9 @@ Also Host Your web projects (HTML/CSS/JS) locally !
 ![main window](https://github.com/Egypt-Open-Source/PyShare/assets/72279810/942f580a-41db-48b9-aba4-9af00d8c6d13)
 
 
-## Diclamber
+## Disclaimer
 
-Use this app for fun and development porposes, not production
+Use this app for fun and development purposes, not production
 
 ## Features
 
@@ -46,7 +46,7 @@ Use this app for fun and development porposes, not production
     python main.py
     ```
 
-2. After Successfull Start, go to http://<your_local_ip_address>:8000 (link will be shown in the program :D)
+2. After Successful Start, go to http://<your_local_ip_address>:8000 (link will be shown in the program :D)
 
 ### Test Screenshot:
 
@@ -66,7 +66,7 @@ If you would like to contribute to PyShare, please follow the guidelines in [CON
 
 This project is licensed under the [MIT License](LICENSE).
 
-## Acknowledgments
+## Acknowledgements
 
 - Special thanks to [PySimpleGUI](https://pysimplegui.readthedocs.io/) for providing an easy way to create GUIs with Python.
 
